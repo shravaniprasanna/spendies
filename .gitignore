@@ -1,0 +1,11 @@
+# Java compiled files
+*.class
+
+# Personal expense and allowance records
+data/*.txt
+
+# VS Code settings
+.vscode/
+
+# Build folders
+target/
