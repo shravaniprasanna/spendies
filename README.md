@@ -7,7 +7,19 @@ Spendies is a student-focused money management application designed to help stud
 
 Built with Core Java, HTML, CSS and JavaScript.
 
+## Preview
+
+### Dashboard
+![Spendies Dashboard](screenshots/dashboard.png)
+
+### Allowance Management
+![Allowance Setup](screenshots/allowance.png)
+
+### Expense History
+![Expense History](screenshots/expense-history.png)
+
 ## Features
+
 
 - Add and delete expenses.
 - Organise expenses into seven categories.
